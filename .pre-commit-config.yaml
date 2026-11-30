@@ -36,7 +36,7 @@ repos:
     - id: pyright
 
   - repo: https://github.com/pre-commit/pre-commit-hooks
-    rev: v5.0.0
+    rev: v6.0.0
     hooks:
       # check for basic syntax errors in python and data files
       - id: check-ast
